@@ -8,13 +8,15 @@ Tenho interesse em programação, Inteligência Artificial e criação de soluç
 
 ---
 
-### 🚀 Tecnologias e ferramentas
+
 
 ### 🚀 Tecnologias e ferramentas
 
 <p align="center">
   <strong>Linguagens de programação</strong>
 </p>
+
+<hr>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
