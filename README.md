@@ -23,6 +23,8 @@ Tenho interesse em programação, Inteligência Artificial e criação de soluç
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45" alt="Java"/>
 </p>
 
+<hr>
+
 <p align="center">
   <strong>Banco de dados</strong>
 </p>
@@ -30,6 +32,8 @@ Tenho interesse em programação, Inteligência Artificial e criação de soluç
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
 </p>
+
+<hr>
 
 <p align="center">
   <strong>Ferramentas</strong>
