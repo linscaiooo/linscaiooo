@@ -69,7 +69,9 @@ Tenho especial interesse em explorar a Inteligência Artificial e desenvolver so
 
 ---
 
-### 📫 Entre em contato
+
+
+### 📫 Entre em contato comigo:
 
 ---
 
@@ -77,13 +79,11 @@ Tenho especial interesse em explorar a Inteligência Artificial e desenvolver so
 
 <p align="center">
   <a href="https://www.linkedin.com/in/caio-lins-marques-131b7b401" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="45" height="45" alt="LinkedIn"/>
   </a>
-  <a href="https://github.com/linscaio2-gif" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+
   <a href="mailto:linscaio2@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="45" height="45" alt="Gmail"/>
   </a>
 </p>
 
