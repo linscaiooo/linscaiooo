@@ -6,7 +6,7 @@ Sou estudante de Tecnologia da Informação na UNINASSAU e estou construindo min
 
 Tenho interesse em programação, Inteligência Artificial e criação de soluções tecnológicas. Busco constantemente ampliar meus conhecimentos, desenvolver projetos e transformar o aprendizado em prática.
 
----
+
 
 
 
@@ -43,13 +43,13 @@ Tenho interesse em programação, Inteligência Artificial e criação de soluç
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/>
 </p>
----
+
 
 ### 🛠️ Projetos
 
 Aqui compartilho projetos desenvolvidos durante minha jornada de aprendizado, colocando em prática meus conhecimentos em programação e desenvolvimento.
 
----
+
 
 ### 📚 Atualmente estudando
 
