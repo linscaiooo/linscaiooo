@@ -71,10 +71,21 @@ Tenho especial interesse em explorar a Inteligência Artificial e desenvolver so
 
 
 
+---
+
 ### 📫 Entre em contato comigo:
 
-
-\<p align="center">   \<a href="[https://www.linkedin.com/in/caio-lins-marques-131b7b401](https://www.linkedin.com/in/caio-lins-marques-131b7b401)" target="\_blank">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg)" width="45" height="45" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/linscaio2-gif](https://github.com/linscaio2-gif)" target="\_blank">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" width="45" height="45" alt="GitHub"/>   \</a>   \<a href="mailto\:linscaio2\@gmail.com">     \<img src="[https://cdn.simpleicons.org/gmail/EA4335](https://cdn.simpleicons.org/gmail/EA4335)" width="45" height="45" alt="Gmail"/>   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/caio-lins-marques-131b7b401">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="45" height="45" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/linscaio2-gif">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45" alt="GitHub">
+  </a>
+  <a href="mailto:linscaio2@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="45" height="45" alt="Gmail">
+  </a>
+</p>
 
 
 
